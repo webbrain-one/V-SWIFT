@@ -1,6 +1,8 @@
+
+
 # ⚡️V-SWIFT: Training a Small VideoMAE Model on a Single Machine in a Day
 
-## ☀️ Ours Meathod Details
+## ☀️ Our Method Details
 
 | ViT-B/16              | VideoMAEv1       | VideoMAEv2       |  V-SWIFT        |  V-SWIFT        |  V-SWIFT        |
 | :---------            | :--------------: | :--------------: | :-------------: | :-------------: | :-------------: |
